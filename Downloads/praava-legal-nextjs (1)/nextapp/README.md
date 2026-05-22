@@ -1,7 +1,6 @@
 # Praava Legal — Hero (Next.js)
 
-Standalone Next.js 14 (App Router) + Tailwind CSS recreation of the hero section
-inspired by https://praavalegal.com/.
+Standalone Next.js 14 (App Router) + Tailwind CSS recreation of the hero section.
 
 ## Run
 
